@@ -1235,3 +1235,6 @@ a.logo-mark .logo-text {
 .coursework a {
   color: var(--accent);
 }
+
+/* Land deep links to a project card below the sticky header */
+.project-card[id] { scroll-margin-top: 96px; }
