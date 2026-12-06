@@ -1238,3 +1238,16 @@ a.logo-mark .logo-text {
 
 /* Land deep links to a project card below the sticky header */
 .project-card[id] { scroll-margin-top: 96px; }
+
+/* Note pointing readers from archived posts to Substack */
+.substack-note {
+  margin: 1.25rem 0 0;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 6px;
+  color: var(--text, inherit);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+.substack-note a { color: var(--accent); font-weight: 600; }
